@@ -1,0 +1,14 @@
+work/
+outputs/
+.env*
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db*
+*.csv
+*.log
+.pytest_cache/
+.vscode/
+.DS_Store
