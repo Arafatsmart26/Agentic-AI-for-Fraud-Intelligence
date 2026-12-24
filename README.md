@@ -2,6 +2,8 @@
 
 **Detect. Investigate. Assess. Act.**
 
+**[Download the Sentinel PowerPoint (.pptx)](https://github.com/Arafatsmart26/Agentic-AI-for-Fraud-Intelligence/releases/download/sentinel-deck-v1/Sentinel.pptx)**
+
 Sentinel AI is a local, single-analyst prototype for reviewing suspicious USD payments. Run it on fictional or de-identified data. It requires no API key or paid service.
 
 ## Try a case
