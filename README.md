@@ -77,6 +77,14 @@ Transaction IDs must be unique within an import. IDs and account codes use up to
 - Never paste credentials into source files, notes or imports. The Git hook blocks common secret patterns and sensitive filenames. It can miss secrets. Inspect staged changes before publishing. The hook must be enabled separately in each clone.
 - A case update requires the expected revision. If another tab changed a case, refresh before retrying. Audit entries are appended through the app and remain editable by someone with direct database access.
 
+## Interface
+
+Use the sun or moon in the top bar to switch themes. The pause button stops the dot wave. The browser remembers both settings, and the wave starts paused when reduced motion is enabled. Select an overview metric or risk level to open the corresponding records. Use the chart's arrow keys to inspect daily values.
+
+The React interface uses Base UI, shadcn/ui Base Nova components, Tailwind CSS and Lucide icons. The background adapts [React Bits DotGrid](https://reactbits.dev/backgrounds/dot-grid) with a Canvas fallback. Inter is bundled locally. The app serves its compiled assets from `static/`, so normal use requires no Node installation or CDN.
+
+To edit the interface, install Node.js and run `npm ci`, change the source under `frontend/`, then run `npm run build`. Commit the rebuilt JavaScript and CSS with the source. License notices for the adapted components and typeface are under `frontend/`.
+
 ## Checks
 
 ```powershell

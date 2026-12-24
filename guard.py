@@ -35,9 +35,11 @@ def check(history=False):
         meta, name = entry.split(b"\t", 1)
         fields = meta.split()
         blob = fields[1 if fields[2].isdigit() and len(fields[2]) == 1 else 2].decode()
-        if PATH.search(name.decode(errors="replace")) or not fields[0].startswith(
-            b"100"
-        ):
+        # Permit only these two root npm manifests. Both still undergo the full content scan.
+        manifest = name in {b"package.json", b"package-lock.json"}
+        if (not manifest and PATH.search(name.decode(errors="replace"))) or not fields[
+            0
+        ].startswith(b"100"):
             raise SystemExit("Blocked a sensitive file path or non-regular file.")
         if blob in blobs:
             continue

@@ -20,6 +20,8 @@ __pycache__/
 *.crt
 *.p12
 *.json*
+!/package.json
+!/package-lock.json
 *.parquet
 *.tsv
 *.xls*
