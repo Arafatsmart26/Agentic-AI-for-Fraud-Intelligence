@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+if [ -x .venv/Scripts/python.exe ]; then
+  exec .venv/Scripts/python.exe guard.py
+elif [ -x .venv/bin/python ]; then
+  exec .venv/bin/python guard.py
+else
+  exec python guard.py
+fi
